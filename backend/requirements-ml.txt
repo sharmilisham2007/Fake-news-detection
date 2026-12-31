@@ -1,0 +1,14 @@
+# Optional ML Training & Transformer Inference Dependencies (Phase 3)
+# Baseline mode (512 MB RAM safe): scikit-learn + scipy + numpy + joblib
+scikit-learn>=1.5.2,<2.0.0
+numpy>=1.26.4,<2.1.0
+scipy>=1.14.1,<2.0.0
+joblib>=1.4.2,<2.0.0
+
+# Transformer mode (4-8+ GB RAM / GPU recommended for MuRIL / XLM-RoBERTa)
+# Uncomment when deploying on a 4+ GB RAM host or training locally:
+# torch>=2.4.0
+# transformers>=4.45.0
+# sentence-transformers>=3.1.0
+# datasets>=3.0.0
+# accelerate>=0.34.0
